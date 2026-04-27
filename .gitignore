@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data: large caches and downloaded datasets stay out of git.
+# Regeneratable from scripts/ + experiments/.
+data/
+
+# Results: experiment outputs (JSONs, logs, figures, RESULTS.md)
+# stay private until the project is published.
+results/
+
+# Internal project notes
+CLAUDE.md
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
